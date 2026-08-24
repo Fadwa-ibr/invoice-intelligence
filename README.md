@@ -71,6 +71,20 @@ Reproduce it: `python generate_test_data.py` then `python evaluate.py`
 
        python extract.py
 
+### Batch processing (folder / zip / rar)
+
+Process a whole batch of invoices at once — point it at a folder, a `.zip`,
+or a `.rar` archive of PDFs:
+
+       python batch_process.py path/to/invoices_folder
+       python batch_process.py path/to/invoices.zip
+       python batch_process.py path/to/invoices.rar -o results.json
+
+Each PDF is run through the same extract → validate → store pipeline, and a
+summary (valid / flagged / duplicate / error counts) is printed at the end.
+`.rar` support requires the `unrar` command-line tool to be installed on
+the system in addition to the `rarfile` Python package.
+
 ## Roadmap
 
 - [x] AI extraction with structured outputs
