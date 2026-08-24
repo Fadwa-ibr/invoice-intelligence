@@ -1,5 +1,6 @@
 google-genai
 streamlit
-pandas 
+pandas
 pytest
-reportlab 
+reportlab
+rarfile
